@@ -74,12 +74,15 @@
 
 # Naming
 
-`Puntuación x-10.`
+`Puntuación 9-10.`
 
 * Variables
   * `Puntuación 9 `
 * Classes
    * `Puntuación 9`
 * Methods 
-   * 
+   * `Puntuación 9` 
 
+# Don’t Repeat Yourself (DRY)
+
+` Puntuación x-10.`
