@@ -77,9 +77,9 @@
 `Puntuación x-10.`
 
 * Variables
-* *
+  * `Puntuación 9 `
 * Classes
-* *
+   * `Puntuación 9`
 * Methods 
-* * 
+   * 
 
