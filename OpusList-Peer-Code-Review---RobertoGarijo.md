@@ -71,3 +71,7 @@
 | Actual output | When Delete is pressed, the comboBox deletes the entry. The JList in the main view is updated and the deleted work is not displayed. The Work is not present in the works.json once saved. If the work has an associated profile image, the .jpg file is removed.|
 | Pass | **Yes**| 
 
+
+# Naming
+
+`Puntuación x-10.`
