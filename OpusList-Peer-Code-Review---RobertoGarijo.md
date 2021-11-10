@@ -4,37 +4,21 @@
 | Description | Build the project. Clone the github repository to a local folder. Open the project in NetBeans. Clean and Build.|
 | Expected output| BUILD SUCCESSFUL |
 | Actual output| BUILD SUCCESSFUL |
-| Pass | **Yes**/NO |
+| Pass | **Yes** |
 
 |Test Case #2| Read |
 |-------------|-----------------|
 | Description |Load the data from obres.json and show them in the UI. The JList is a JList<Obra>|
 | Expected output | The data of every obra is shown in a line of the JList.|
 | Actual output| Exception el path del json no es el especificado por el cliente C:\Users\xxx\AppData\Local\OpusList\data\obres.json| 
-| Pass | Yes/NO| 
+| Pass | **NO**| 
 
-
-| Test Case #3| Insert with image.| 
+| Test Case #3 | Insert with image.| 
 |-------------|-----------------|
 | Description |Insert a new record into the obres.json using the UI. Show the Insert Obra dialog. Introduce the required data. Insert the data in the internal memory structure. Include an image for the user profile loaded from your local drive. Save the data to the obras.json.|
-
-
-
-
-Expected output
-A new record is added to the obras.json. The new image file is created in the AppData\Local\OpusList\images folder.
-
-
-
-
-Actual output
-A new record is added to obras.json. The new image file is not created in the AppData\Local\OpusList\images folder.
-
-
-
-
-Pass
-Yes/NO
+| Expected output| A new record is added to the obras.json. The new image file is created in the AppData\Local\OpusList\images folder.| 
+| Actual output | A new record is added to obras.json. The new image file is not created in the AppData\Local\OpusList\images folder.| 
+| Pass | Yes/NO | 
 
 
 
