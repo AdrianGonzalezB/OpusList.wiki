@@ -75,3 +75,11 @@
 # Naming
 
 `Puntuación x-10.`
+
+* Variables
+* *
+* Classes
+* *
+* Methods 
+* * 
+
