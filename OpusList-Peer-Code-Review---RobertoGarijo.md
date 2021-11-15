@@ -85,7 +85,7 @@
 
 # Don’t Repeat Yourself (DRY)
 
-` Puntuación x-10.`
+` Puntuación 6-10.`
 
 * El metodo resizImageIcon podria solo usarse 1 vez y llamarlo cuando se necesite.
 
